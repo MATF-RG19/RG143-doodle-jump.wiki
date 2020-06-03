@@ -14,7 +14,7 @@ Dodato pracenje rezultata.
 
 # 3. Nedelja 
 
-Dodate teksture za pocetni i krajnji ekran. Dodati pocetni i krajnji ekran. Dodata mogucnost restartovanja igre na dugme 'r'
+Dodate teksture za pocetni i krajnji ekran. Dodati pocetni i krajnji ekran. Dodata mogucnost restartovanja igre na dugme 'r'. Napravljen model helikoptera umesto genericne kocke za igraca. Dodato osvetljenje.
 
 ![Izvestaj 3](https://github.com/MATF-RG19/RG143-doodle-jump/blob/master/Izvestaji/izvestaj%203.png)
 ![Izvestaj 3](https://github.com/MATF-RG19/RG143-doodle-jump/blob/master/Izvestaji/end_screen.png)
