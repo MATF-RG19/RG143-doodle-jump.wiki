@@ -19,3 +19,9 @@ Dodate teksture za pocetni i krajnji ekran. Dodati pocetni i krajnji ekran. Doda
 ![Izvestaj 3](https://github.com/MATF-RG19/RG143-doodle-jump/blob/master/Izvestaji/izvestaj%203.png)
 ![Izvestaj 3](https://github.com/MATF-RG19/RG143-doodle-jump/blob/master/Izvestaji/end_screen.png)
 ![Izvestaj 3](https://github.com/MATF-RG19/RG143-doodle-jump/blob/master/Izvestaji/start_screen.png)
+
+# 2. Nedelja
+
+Napravljene razlicite prepreke. Dodata rotacija helikopteru.
+
+![Izvestaj 2](https://github.com/MATF-RG19/RG143-doodle-jump/blob/master/Izvestaji/izvestaj%204.png)
